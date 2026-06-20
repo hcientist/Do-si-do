@@ -1,0 +1,20 @@
+@import "./jmucs-branding.css";
+
+:root {
+  --neon-pink:        #FF2DE6;
+  --neon-purple:      #BF00FF;
+  --neon-yellow:      #F2FF00;
+  --neon-green:       #39FF14;
+  --neon-blue-dark:   #003CFF;
+  --neon-blue-light:  #00DDFF;
+  --neon-orange:      #FFA200;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--jmu-purple);
+  overflow: hidden;
+  touch-action: none;
+}
