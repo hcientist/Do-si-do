@@ -1,7 +1,7 @@
 {
   "name": "dosido",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.16",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -11,7 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@board.fun/web-sdk": "^1.0.0-beta.5"
+    "@board.fun/web-sdk": "^1.0.0-beta.6"
   },
   "devDependencies": {
     "@board.fun/web-pack": "^1.0.0-beta.3",

@@ -1,4 +1,4 @@
-# brick-brake-bow — agent guide
+# do-si-do — agent guide
 
 This is a Board web game. Board is a 23.8" 1080p touch-display gaming console
 that tracks physical Pieces on the screen alongside finger touches. The game
@@ -22,3 +22,16 @@ Project facts:
   its `appId`. Commit it; the appId scopes saves on the device.
 - Deploy and observe with the `board-connect` CLI: `install <zip> --launch`,
   `logs <appId> --follow`, `screenshot --out shot.png`.
+
+## Pausing
+
+```js
+// In a WebView, the page's visibility flips when the overlay covers the app.
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    pauseGameplay();   // overlay opened (or app backgrounded)
+  } else {
+    resumeGameplay();  // overlay dismissed (or app foregrounded)
+  }
+});
+```
